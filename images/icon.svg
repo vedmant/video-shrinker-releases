@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Video Shrinker</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D5BF6"/>
+      <stop offset="0.55" stop-color="#3B6FE8"/>
+      <stop offset="1" stop-color="#0FB5AE"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B4BE0"/>
+      <stop offset="1" stop-color="#1F8FC4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Square to the edges: iOS rounds the corners itself. -->
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+
+  <!-- The video, with a soft shadow under it. -->
+  <rect x="292" y="370" width="440" height="312" rx="76" fill="#1B1464" opacity="0.18"/>
+  <rect x="292" y="356" width="440" height="312" rx="76" fill="#FFFFFF"/>
+  <path d="M460 438 L460 586 L592 512 Z" fill="url(#play)" stroke="url(#play)" stroke-width="30" stroke-linejoin="round"/>
+
+  <!-- Four arrows closing in: smaller. -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 182 L246 288 M250 186 V292 H144"/>
+    <path d="M884 182 L778 288 M774 186 V292 H880"/>
+    <path d="M140 842 L246 736 M250 838 V732 H144"/>
+    <path d="M884 842 L778 736 M774 838 V732 H880"/>
+  </g>
+</svg>
